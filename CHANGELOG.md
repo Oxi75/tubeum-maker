@@ -4,6 +4,14 @@ Alle nennenswerten Änderungen am Tubeum Maker. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/) – gemeinsam mit Tubeum.
 
+## [0.37.2] – 2026-12-06
+
+### Behoben
+- Der Maker lässt sich jetzt richtig als App installieren (Chrome/Edge, Windows): eigenes
+  Web-App-Manifest mit Maker-Icon und fester Adresse, startet auch ohne Netz. Bisher entstand nur
+  eine Verknüpfung mit dem Tubeum-Icon, die nach einem Neustart nicht mehr auf die App zeigte.
+  Eine alte Verknüpfung bitte einmal entfernen und den Maker neu installieren.
+
 ## [0.37.0] – 2026-12-06
 
 Erste öffentliche Version.
