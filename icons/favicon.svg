@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a2e1b"/>
+      <stop offset="0.55" stop-color="#3a2416"/>
+      <stop offset="1" stop-color="#22140b"/>
+    </linearGradient>
+    <clipPath id="bg"><rect width="512" height="512" rx="112.64"/></clipPath>
+  </defs>
+  <g clip-path="url(#bg)">
+    <rect width="512" height="512" fill="url(#wood)"/>
+    <path d="M0 40.96C153.6 40.96 307.2 40.96 512 40.96" stroke="#000" stroke-opacity="0.04" stroke-width="3.07" fill="none"/><path d="M0 94.72C153.6 104.87 307.2 84.57 512 100.81" stroke="#000" stroke-opacity="0.06" stroke-width="6.14" fill="none"/><path d="M0 148.48C153.6 145.86 307.2 151.1 512 146.91" stroke="#000" stroke-opacity="0.08" stroke-width="3.07" fill="none"/><path d="M0 202.24C153.6 192.76 307.2 211.72 512 196.55" stroke="#000" stroke-opacity="0.04" stroke-width="6.14" fill="none"/><path d="M0 256C153.6 261.06 307.2 250.94 512 259.04" stroke="#000" stroke-opacity="0.06" stroke-width="3.07" fill="none"/><path d="M0 309.76C153.6 317.94 307.2 301.58 512 314.67" stroke="#000" stroke-opacity="0.08" stroke-width="6.14" fill="none"/><path d="M0 363.52C153.6 356.35 307.2 370.69 512 359.22" stroke="#000" stroke-opacity="0.04" stroke-width="3.07" fill="none"/><path d="M0 417.28C153.6 410.95 307.2 423.61 512 413.48" stroke="#000" stroke-opacity="0.06" stroke-width="6.14" fill="none"/><path d="M0 471.04C153.6 479.84 307.2 462.24 512 476.32" stroke="#000" stroke-opacity="0.08" stroke-width="3.07" fill="none"/>
+  </g>
+  <defs>
+    <radialGradient id="e-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0.55" stop-color="#5dff6a" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#5dff6a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="e-green" cx="226" cy="164.7" r="174.15" gradientUnits="userSpaceOnUse">
+      <stop offset="0.2" stop-color="#c9ffb8"/>
+      <stop offset="0.5" stop-color="#6dff5e"/>
+      <stop offset="1" stop-color="#22c43a"/>
+    </radialGradient>
+    <linearGradient id="e-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2c2f"/>
+      <stop offset="1" stop-color="#55555a"/>
+    </linearGradient>
+    <radialGradient id="e-dome" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#76746f"/>
+      <stop offset="0.65" stop-color="#5a5854"/>
+      <stop offset="1" stop-color="#3a3936"/>
+    </radialGradient>
+    <!-- raue, matte Oberfläche der Kuppel: feines Korn statt Glanzpunkt -->
+    <filter id="e-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="3" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="1.2 0 0 0 -0.42  1.2 0 0 0 -0.42  1.2 0 0 0 -0.42  0 0 0 1 0" result="g"/>
+      <feComposite in="g" in2="SourceGraphic" operator="in" result="gc"/>
+      <feBlend in="SourceGraphic" in2="gc" mode="soft-light"/>
+    </filter>
+    <filter id="e-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8.1"/>
+    </filter>
+    <clipPath id="e-screen"><circle cx="226" cy="226" r="139.32"/></clipPath>
+  </defs>
+  <!-- grüner Schein ums Glas -->
+  <circle cx="226" cy="226" r="213.84" fill="url(#e-glow)"/>
+  <!-- Fassung -->
+  <circle cx="226" cy="226" r="162" fill="#0f0a06"/>
+  <g clip-path="url(#e-screen)">
+    <!-- graue Abschirmung (alles außerhalb des Fächers) -->
+    <rect x="86.68" y="86.68" width="278.64" height="278.64" fill="url(#e-shield)"/>
+    <!-- Fächer unterhalb der Abschirmkante: Steuerstege (grünlich-grau) … -->
+    <rect x="86.68" y="206.5" width="278.64" height="158.82" fill="#1e3324"/>
+    <!-- … darauf die leuchtenden Keile, weichgezeichnet als Schein und scharf -->
+    <g filter="url(#e-blur)" opacity="0.5">
+      <path d="M226 164.7L-166.75 21.75L-173.7 42.5L-179.54 63.59L-184.28 84.95L-187.89 106.53L-190.37 128.27L-191.71 150.11L-191.9 171.99L-190.94 193.85L-188.84 215.64L-185.61 237.28L-181.25 258.72L-175.77 279.9L-169.19 300.77L-161.53 321.27L-152.8 341.34L-143.04 360.92L-132.26 379.96L-120.5 398.42L-107.8 416.23L-94.18 433.36L-79.68 449.75L-64.34 465.35L-48.21 480.14L-31.32 494.06L-13.73 507.07L4.51 519.15L23.37 530.26L36.25 537.1Z" fill="#5dff6a"/><path d="M226 164.7L131.98 571.95L153.42 576.31L175.06 579.54L196.84 581.64L218.71 582.6L240.59 582.4L262.43 581.07L284.17 578.59L305.75 574.98L320.02 571.95Z" fill="#5dff6a"/><path d="M226 164.7L415.75 537.1L434.98 526.66L453.64 515.23L471.67 502.84L489.03 489.52L505.67 475.3L521.54 460.24L536.6 444.37L550.82 427.73L564.14 410.37L576.53 392.34L587.96 373.68L598.41 354.45L607.83 334.7L616.2 314.48L623.5 293.86L629.72 272.88L634.83 251.6L638.81 230.08L641.67 208.39L643.39 186.57L643.96 164.7L643.39 142.82L641.67 121.01L638.81 99.32L634.83 77.8L629.72 56.52L623.5 35.54L618.75 21.75Z" fill="#5dff6a"/>
+    </g>
+    <path d="M226 164.7L-166.75 21.75L-173.7 42.5L-179.54 63.59L-184.28 84.95L-187.89 106.53L-190.37 128.27L-191.71 150.11L-191.9 171.99L-190.94 193.85L-188.84 215.64L-185.61 237.28L-181.25 258.72L-175.77 279.9L-169.19 300.77L-161.53 321.27L-152.8 341.34L-143.04 360.92L-132.26 379.96L-120.5 398.42L-107.8 416.23L-94.18 433.36L-79.68 449.75L-64.34 465.35L-48.21 480.14L-31.32 494.06L-13.73 507.07L4.51 519.15L23.37 530.26L36.25 537.1Z" fill="url(#e-green)"/><path d="M226 164.7L131.98 571.95L153.42 576.31L175.06 579.54L196.84 581.64L218.71 582.6L240.59 582.4L262.43 581.07L284.17 578.59L305.75 574.98L320.02 571.95Z" fill="url(#e-green)"/><path d="M226 164.7L415.75 537.1L434.98 526.66L453.64 515.23L471.67 502.84L489.03 489.52L505.67 475.3L521.54 460.24L536.6 444.37L550.82 427.73L564.14 410.37L576.53 392.34L587.96 373.68L598.41 354.45L607.83 334.7L616.2 314.48L623.5 293.86L629.72 272.88L634.83 251.6L638.81 230.08L641.67 208.39L643.39 186.57L643.96 164.7L643.39 142.82L641.67 121.01L638.81 99.32L634.83 77.8L629.72 56.52L623.5 35.54L618.75 21.75Z" fill="url(#e-green)"/>
+    <!-- … und oberhalb der Kante die graue Abschirmung über allem -->
+    <rect x="86.68" y="86.68" width="278.64" height="119.82" fill="url(#e-shield)"/>
+    <line x1="86.68" y1="206.5" x2="365.32" y2="206.5" stroke="#000" stroke-opacity="0.35" stroke-width="1.94"/>
+    <!-- Kuppel: matt, rau, ohne Glanz -->
+    <circle cx="226" cy="164.7" r="78.02" fill="url(#e-dome)" filter="url(#e-grain)"/>
+    <circle cx="226" cy="164.7" r="78.02" fill="none" stroke="#000" stroke-opacity="0.35" stroke-width="2.43"/>
+  </g>
+  <!-- Glasrand mit Lichtkante -->
+  <circle cx="226" cy="226" r="150.66" fill="none" stroke="#000" stroke-opacity="0.55" stroke-width="8.1"/>
+  <path d="M89.91 147.43A157.14 157.14 0 0 1 185.33 74.21" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="5.67" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1efe8"/><stop offset="0.5" stop-color="#a9a7a0"/><stop offset="1" stop-color="#6c6a64"/>
+    </linearGradient>
+    <linearGradient id="grip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f05a3c"/><stop offset="0.55" stop-color="#c4281a"/><stop offset="1" stop-color="#7d140b"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(470 470) rotate(-135) scale(1.3)">
+    <!-- Griff -->
+    <rect x="-8" y="-27" width="128" height="54" rx="22" fill="url(#grip)" stroke="#3a0a05" stroke-width="4"/>
+    <path d="M14 -14H108M14 0H108M14 14H108" stroke="#000" stroke-opacity="0.25" stroke-width="5"/>
+    <rect x="112" y="-17" width="24" height="34" rx="6" fill="#2a1a10"/>
+    <!-- Klinge -->
+    <rect x="134" y="-10" width="84" height="20" rx="3" fill="url(#steel)" stroke="#2b2a27" stroke-width="3"/>
+    <path d="M216 -10L240 -4V4L216 10Z" fill="url(#steel)" stroke="#2b2a27" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>
