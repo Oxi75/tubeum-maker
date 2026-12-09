@@ -4,6 +4,15 @@ Alle nennenswerten Änderungen am Tubeum Maker. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/) – gemeinsam mit Tubeum.
 
+## [0.38.0] – 2026-12-09
+
+### Neu
+- Bei den Stellungen eines Wellenschalters stehen jetzt auch **TA** (Plattenspieler) und **TB**
+  (Tonband) zur Auswahl (Formatstufe 18, braucht Tubeum 0.38.0).
+- KI-Skill erweitert: Wellenschalter mit TA/TB, schräg gesehene Hebel (ein Bild je Stellung),
+  Bandanzeige, selbst gerenderte Drehknöpfe (Überblendbilder je Riffelteilung, Markierungspunkt
+  auf seiner Bahn, getrennt drehbarer Doppelknopf) und das magische Auge in der Schrägansicht.
+
 ## [0.37.2] – 2026-12-06
 
 ### Behoben
