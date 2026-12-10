@@ -4,6 +4,19 @@ Alle nennenswerten Änderungen am Tubeum Maker. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/) – gemeinsam mit Tubeum.
 
+## [0.40.2] – 2026-12-10
+
+### Neu
+- Menü **Radio ▾** → **Radio schließen**: kein Radio mehr offen (Rückfrage bei ungespeicherten
+  Änderungen); bleibt auch beim nächsten Start zu, bis du oben eines wählst.
+- **Radios verwalten …**: alle Radios im Maker mit Öffnen, Als .radio-Datei speichern (ohne
+  Öffnen) und Entfernen – auch mehrere auf einmal und auch Radios, die sich nicht öffnen lassen.
+  Der Dialog erklärt, wo die Radios liegen: im Speicher des Browsers, nicht als Dateien.
+- Anleitung: Abschnitt „Wo liegen meine Radios?“.
+
+### Geändert
+- Der wirkungslose erste Eintrag „Radio“ in der aufgeklappten Menüliste ist weg.
+
 ## [0.39.1] – 2026-12-10
 
 ### Neu

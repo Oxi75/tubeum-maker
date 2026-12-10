@@ -172,7 +172,8 @@ Ohne Radio zeigt der Maker die Willkommensseite mit **Neues Radio …** und\r
 \r
 - **Oben**, von links:\r
   - Versionsnummer des Makers.\r
-  - Menü **Radio ▾** (neu, Assistent, Kopie, öffnen, speichern, Bilder und Dateien, entfernen).\r
+  - Menü **Radio ▾** (neu, Assistent, Kopie, öffnen, speichern, Bilder und Dateien, schließen,\r
+    entfernen, Radios verwalten).\r
   - Auswahl des Radios.\r
   - **Bearbeiten / Bedienen**: Griffe am Foto oder Radio spielen.\r
   - **↶ ↷** Rückgängig und Wiederholen.\r
@@ -713,7 +714,20 @@ Im Menü **Radio ▾**:\r
   gebracht; Dateien aus einem neueren Maker lehnt er mit Hinweis ab.\r
 - **Kopie als neues Radio …**: alles übernehmen, unter neuem Namen weiterbauen – z. B. für ein\r
   Schwestermodell.\r
+- **Radio schließen**: kein Radio mehr offen (bei ungespeicherten Änderungen fragt der Maker);\r
+  auch beim nächsten Start bleibt es zu, bis du oben eines wählst.\r
 - **Radio aus dem Maker entfernen …** (nur Web-App): vorher als .radio-Datei sichern.\r
+- **Radios verwalten …**: alle Radios im Maker auf einen Blick – öffnen, als .radio-Datei\r
+  speichern (ohne es zu öffnen) und entfernen, auch mehrere auf einmal (ankreuzen, dann\r
+  **Ausgewählte entfernen**). So wirst du auch Radios los, die sich nicht öffnen lassen.\r
+\r
+### Wo liegen meine Radios?\r
+\r
+Die Web-App speichert ihre Radios **im Speicher des Browsers** – nicht als Dateien auf dem\r
+Rechner, und getrennt je Browser. Öffnest du eine .radio-Datei, legt der Maker eine Kopie an; die\r
+Datei selbst ändert er nie. Was du behalten oder weitergeben willst, speicherst du als\r
+.radio-Datei. **Entfernen** löscht nur die Kopie im Maker. Auch das Löschen der Browserdaten für\r
+die Seite des Makers entfernt alle Radios – vorher sichern.\r
 \r
 ## Mit einer KI arbeiten\r
 \r
@@ -868,7 +882,16 @@ The **Radio ▾** menu at the top left:\r
 - **Open .radio file …** / **Save as .radio file**: exchange radios, back up, open in Tubeum.\r
 - **Images and files …**: add images (light layer, knob, back …) and delete unused ones. Added\r
   images are suggested in “Image file”, “Image” etc.\r
+- **Close radio**: no radio open any more (asks about unsaved changes); it stays closed on the\r
+  next start until you pick one at the top.\r
 - **Remove radio from the Maker …** (web app only).\r
+- **Manage radios …**: all radios in the Maker at a glance – open, save as .radio file (without\r
+  opening it) and remove, also several at once. This also gets rid of radios that cannot be opened.\r
+\r
+**Where are my radios?** The web app keeps its radios **in the browser’s storage** – not as files\r
+on your computer, and separately for each browser. Opening a .radio file makes a copy; the file\r
+itself is never changed. Save what you want to keep or share as a .radio file. Removing only\r
+deletes the copy in the Maker; clearing the browser data for the Maker’s site removes all radios.\r
 \r
 \r
 ## The window\r
@@ -1082,4 +1105,4 @@ to one channel. Use stereo only for real stereo sets. Stations without sound pro
   [GoatCounter privacy](https://www.goatcounter.com/help/privacy).\r
 - Clearing browser data also deletes radios stored there – save finished radios as \`.radio\` files.\r
 \r
-`,S="tubeum-radio-skill.zip",g=a=>a.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");function k(a){return a.toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").replace(/[`*]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}const p=a=>/^anleitung\/[a-z0-9][a-z0-9._-]*\.(webp|png|jpg|svg)$/i.test(a)&&!a.includes("..");function h(a,n){return g(a).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\[([^\]]+)\]\((#[a-z0-9-]+)\)/g,'<a href="$2">$1</a>').replace(/\[([^\]]+)\]\(([a-z0-9-]+\.zip)\)/g,`<a href="${g(n)}$2" download>$1</a>`).replace(/\[([^\]]+)\]\((https:\/\/[^)\s"]+)\)/g,'<a href="$2" target="_blank" rel="noreferrer">$1</a>').replace(/&lt;(https?:\/\/[^&]+)&gt;/g,'<a href="$1" target="_blank" rel="noreferrer">$1</a>')}function F(a){const n=[];for(const i of a.split(/\r?\n/)){const t=/^(#{1,3})\s+(.*)$/.exec(i);t&&n.push({level:t[1].length,text:t[2].replace(/[`*]/g,""),id:k(t[2])})}return n}function v(a,n=""){const i=[],t=[];let e=[],r=[];const s=()=>{e.length&&i.push(`<p>${h(e.join(" "),n)}</p>`),r.length&&i.push(`<blockquote>${h(r.join(" "),n)}</blockquote>`),e=[],r=[]},l=(o=-1)=>{for(;t.length&&t[t.length-1]>o;)i.push("</li></ul>"),t.pop()};for(const o of a.split(/\r?\n/)){const c=/^(#{1,3})\s+(.*)$/.exec(o),b=/^\s*!\[([^\]]*)\]\(([^)\s]+)\)\s*$/.exec(o),m=/^(\s*)(?:[-*]|\d+\.)\s+(.*)$/.exec(o),f=/^>\s?(.*)$/.exec(o);if(f)e.length&&s(),l(),r.push(f[1].trim());else if(c){s(),l();const d=c[1].length+1;i.push(`<h${d} id="${k(c[2])}">${h(c[2],n)}</h${d}>`)}else if(b){s(),l();const[,d,u]=b;p(u)?i.push(`<figure><img src="${g(n+u)}" alt="${g(d)}" loading="lazy" />`+(d?`<figcaption>${h(d,n)}</figcaption>`:"")+"</figure>"):i.push(`<p>${h(o.trim(),n)}</p>`)}else if(m){s();const d=m[1].length,u=t[t.length-1];u===void 0||d>u?(i.push("<ul><li>"),t.push(d)):(l(d),i.push("</li><li>")),i.push(h(m[2],n))}else o.trim()?t.length&&/^\s+/.test(o)?i.push(" "+h(o.trim(),n)):(r.length&&s(),l(),e.push(o.trim())):s()}return s(),l(),i.join("")}export{S,w as a,F as h,v as m,z as t};
+`,S="tubeum-radio-skill.zip",g=a=>a.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");function k(a){return a.toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").replace(/[`*]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}const p=a=>/^anleitung\/[a-z0-9][a-z0-9._-]*\.(webp|png|jpg|svg)$/i.test(a)&&!a.includes("..");function h(a,n){return g(a).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\[([^\]]+)\]\((#[a-z0-9-]+)\)/g,'<a href="$2">$1</a>').replace(/\[([^\]]+)\]\(([a-z0-9-]+\.zip)\)/g,`<a href="${g(n)}$2" download>$1</a>`).replace(/\[([^\]]+)\]\((https:\/\/[^)\s"]+)\)/g,'<a href="$2" target="_blank" rel="noreferrer">$1</a>').replace(/&lt;(https?:\/\/[^&]+)&gt;/g,'<a href="$1" target="_blank" rel="noreferrer">$1</a>')}function v(a){const n=[];for(const i of a.split(/\r?\n/)){const t=/^(#{1,3})\s+(.*)$/.exec(i);t&&n.push({level:t[1].length,text:t[2].replace(/[`*]/g,""),id:k(t[2])})}return n}function B(a,n=""){const i=[],t=[];let e=[],r=[];const s=()=>{e.length&&i.push(`<p>${h(e.join(" "),n)}</p>`),r.length&&i.push(`<blockquote>${h(r.join(" "),n)}</blockquote>`),e=[],r=[]},l=(o=-1)=>{for(;t.length&&t[t.length-1]>o;)i.push("</li></ul>"),t.pop()};for(const o of a.split(/\r?\n/)){const c=/^(#{1,3})\s+(.*)$/.exec(o),f=/^\s*!\[([^\]]*)\]\(([^)\s]+)\)\s*$/.exec(o),m=/^(\s*)(?:[-*]|\d+\.)\s+(.*)$/.exec(o),b=/^>\s?(.*)$/.exec(o);if(b)e.length&&s(),l(),r.push(b[1].trim());else if(c){s(),l();const d=c[1].length+1;i.push(`<h${d} id="${k(c[2])}">${h(c[2],n)}</h${d}>`)}else if(f){s(),l();const[,d,u]=f;p(u)?i.push(`<figure><img src="${g(n+u)}" alt="${g(d)}" loading="lazy" />`+(d?`<figcaption>${h(d,n)}</figcaption>`:"")+"</figure>"):i.push(`<p>${h(o.trim(),n)}</p>`)}else if(m){s();const d=m[1].length,u=t[t.length-1];u===void 0||d>u?(i.push("<ul><li>"),t.push(d)):(l(d),i.push("</li><li>")),i.push(h(m[2],n))}else o.trim()?t.length&&/^\s+/.test(o)?i.push(" "+h(o.trim(),n)):(r.length&&s(),l(),e.push(o.trim())):s()}return s(),l(),i.join("")}export{S,w as a,v as h,B as m,z as t};
