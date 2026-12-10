@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen am Tubeum Maker. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/) – gemeinsam mit Tubeum.
 
+## [0.40.3] – 2026-12-10
+
+### Behoben
+- Die Rückfrage beim Entfernen las sich so, als speichere „OK“ das Radio. Jetzt: „… wird
+  geschlossen und seine Daten werden aus dem Maker entfernt. Willst du es wirklich schließen und
+  löschen?“ – ebenso beim Entfernen mehrerer Radios.
+
 ## [0.40.2] – 2026-12-10
 
 ### Neu
