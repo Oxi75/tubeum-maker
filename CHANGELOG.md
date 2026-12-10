@@ -4,6 +4,18 @@ Alle nennenswerten Änderungen am Tubeum Maker. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/) – gemeinsam mit Tubeum.
 
+## [0.39.1] – 2026-12-10
+
+### Neu
+- Der Maker meldet jetzt, wenn eine neue Version bereitliegt (oben in der Leiste: **Jetzt laden**
+  oder ✕ für später). Geprüft wird beim Start, beim Zurückkehren ins Fenster und stündlich; vor
+  dem Neuladen fragt er nach ungespeicherten Änderungen.
+
+### Behoben
+- Bisher wartete eine neue Version still, bis alle Maker-Fenster geschlossen waren – ein
+  installierter Maker blieb so auf altem Stand und lehnte neuere Radios ab. Die Meldung bei zu
+  neuen Radio-Dateien nennt jetzt den Weg: alle Maker-Fenster schließen und neu öffnen.
+
 ## [0.38.0] – 2026-12-09
 
 ### Neu
